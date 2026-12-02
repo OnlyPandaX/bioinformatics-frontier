@@ -1,0 +1,99 @@
+# 多组学研究简报
+
+**2026年12月3日（周四）| 近48小时精选**
+
+> 搜索窗口：2026-12-01 23:36 UTC 至 2026-12-02 23:36 UTC  
+> 数据源：Nature Portfolio、arXiv q-bio.GN/q-bio.QM/q-bio.CB、bioRxiv、medRxiv
+
+## 整体趋势
+
+空间组学研究正从测量后的聚类，转向把组织形态、单细胞参照和遗传学结合起来，推断空间中未直接测得的表达程序；与之并行，AI 开始自动参与生物信息学方法开发，而蛋白组学基准工作提醒我们，更多鉴定并不必然带来更可靠的定量结论。跨模态整合的价值越来越取决于独立验证、误差刻画和研究场景，而不只是模型规模或特征数量。
+
+## 精选论文
+
+### 1. Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP
+
+**作者**：Zheqi Hu, Zirui Zhu, Linghan Cai 等；通讯作者 Zhiyuan Yuan、Yongbing Zhang  
+**平台**：Nature Genetics（Nature Portfolio） | **日期**：2026-12-02 | **DOI**：10.1038/s41588-026-02846-x  
+**链接**：[Nature 文章页](https://www.nature.com/articles/s41588-026-02846-x) · [DOI](https://doi.org/10.1038/s41588-026-02846-x)
+
+**一句话概要**：将组织形态与单细胞参照结合，补全全切片空间多组学。
+
+**主要贡献**：
+- 提出 STEP，以概率推断和深度学习整合组织学、空间转录组及单细胞或多组学数据，并同时处理已有测量与未测区域。
+- 在 Xenium、CITE-seq、成像质谱流式等模态间进行整合，并用六张低分辨率空间转录组切片重建三维脑多组学图谱。
+
+**Critical 简评**：空间组学通常只覆盖部分组织或有限基因面板，STEP 将形态信息和单细胞参照用于扩展空间图谱，推动了从“描绘已测区域”到“推断全组织”的分析。摘要展示了多种模态的应用，但未测区域的推断仍可能受参考数据、配准误差和组织异质性影响；后续应以盲法留出的高分辨率实测数据验证，并报告逐区域的不确定性。
+
+### 2. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis
+
+**作者**：Roser Vilarrasa-Blasi, Seungjoon Kim, Jakov Korzhenevich 等  
+**平台**：Nature Genetics（Nature Portfolio） | **日期**：2026-12-02 | **DOI**：10.1038/s41588-026-02836-z  
+**链接**：[Nature 文章页](https://www.nature.com/articles/s41588-026-02836-z) · [DOI](https://doi.org/10.1038/s41588-026-02836-z)
+
+**一句话概要**：用跨生命阶段骨髓单细胞多组学界定 B 细胞发育差异。
+
+**主要贡献**：
+- 构建覆盖超过 150 万骨髓细胞的单细胞基因表达与染色质可及性图谱，解析胎儿期与出生后 B 淋巴生成的内在及微环境调控。
+- 识别成人骨髓中的 preProB-like 细胞群及胎儿细胞的白血病相关特征，并据此建立人诱导多能干细胞来源 B 细胞前体的无饲养层培养方案。
+
+**Critical 简评**：跨生命阶段的细胞与染色质图谱为理解 B 细胞发育和血液肿瘤易感性提供了资源，也把组学发现推进到体外分化方案。不同阶段数据整合仍需关注队列与批次差异；图谱中的候选调控关系也不等同于因果机制，后续需要扰动实验及更长期的细胞功能验证。
+
+### 3. Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics
+
+**作者**：Hanbyul Lee, Haochen Sun, Xuewei Cao 等  
+**平台**：Nature Communications（Nature Portfolio） | **日期**：2026-12-02 | **DOI**：10.1038/s41467-026-79696-y  
+**链接**：[Nature 文章页](https://www.nature.com/articles/s41467-026-79696-y) · [DOI](https://doi.org/10.1038/s41467-026-79696-y)
+
+**一句话概要**：以自适应空间核识别多尺度基因程序并连接疾病遗传学。
+
+**主要贡献**：
+- 提出 Spacelink，以自适应空间核和 Effective Spatial Variability 指标在组织及细胞类型尺度检测空间变异基因；摘要报告相较八种方法最高 3.7 倍检验效能，并维持假发现率控制。
+- 在三种人类组织和 113 种复杂性状中评估疾病相关性，并将方法用于小鼠器官发生和阿尔茨海默病皮层分析，提出与疾病风险相关的空间基因程序。
+
+**Critical 简评**：把空间表达模式与人类遗传学相连，有助于从“哪些基因变化”进一步追问“这些变化发生在何种组织结构中”。摘要报告的效能和疾病信息量提升仍取决于所选基线、组织与数据平台；独立组织及新平台复现，并进一步区分空间表达变化与细胞组成变化，将决定其外推能力。
+
+### 4. Towards automated development of computational biology methods
+
+**作者**：Alistair Turcan, Elizabeth Dorans, Jason Kwon 等  
+**平台**：bioRxiv（预印本，v1） | **日期**：2026-12-02 | **DOI**：10.64898/2026.12.01.770660  
+**链接**：[bioRxiv 文章页](https://www.biorxiv.org/content/10.64898/2026.12.01.770660v1) · [DOI](https://doi.org/10.64898/2026.12.01.770660)
+
+**一句话概要**：让 AI 智能体在代码与数据空间中自主构建生物信息学方法。
+
+**主要贡献**：
+- 提出 TusoAI，在大规模代码库和辅助生物数据中联合搜索与迭代建模，并可与 Biomni 结合执行自然语言驱动的方法开发。
+- 摘要报告其评估覆盖 14 个计算生物学问题；在九个单细胞及空间基因组任务上，相较摘要所述最佳已发表方法取得 4.3%–40.6% 的预测性能提升和 4.9–59.8 倍的计算效率提升。
+
+**Critical 简评**：自动化方法开发可能减少重复的代码实现和模型试验成本，但系统也会同时搜索数据、特征和算法，因而需要特别防范基准泄漏及对既有测试集的适配。摘要中的广泛提升值得关注；由于这是未经过同行评审的预印本，仍需独立团队复现、预先锁定评测任务，并审计自动搜索过程和失败案例。
+
+### 5. Beyond Identification Counts: Benchmarking Missingness, Quantitative Reliability, and Biological Inference Across Four DIA Proteomics Pipelines
+
+**作者**：Uladzislau Vadadokhau, Peyman Choopanian, Faezeh Ramezani 等  
+**平台**：bioRxiv（预印本，v1） | **日期**：2026-12-02 | **DOI**：10.64898/2026.12.01.770178  
+**链接**：[bioRxiv 文章页](https://www.biorxiv.org/content/10.64898/2026.12.01.770178v1) · [DOI](https://doi.org/10.64898/2026.12.01.770178)
+
+**一句话概要**：比较四种 DIA 流程，显示鉴定数、缺失结构与定量可靠性不可互代。
+
+**主要贡献**：
+- 在卵巢癌 c-Jun 敲除及药物处理数据上比较 AlphaDIA、DIA-NN、MaxDIA 和 Spectronaut，评估鉴定覆盖、缺失模式、定量精度和下游生物学推断。
+- 在四种流程均可检验的 7,460 个蛋白组中，仅 16 个在基因型与处理交互检验中被所有流程共同判为显著；各流程的蛋白定量和 JUN 区分能力亦有差异。
+
+**Critical 简评**：这项比较抓住了蛋白组学实践中的关键问题：鉴定更多或缺失更少，并不自动意味着定量更准确或生物学结论更稳健。研究集中于单一卵巢癌扰动数据集和筛选后的 68 次运行，流程排序可能依赖样本、仪器及分析设置；需要跨队列、跨平台复测，并预先定义分析目标与评价指标。
+
+## 近48小时其他相关发现
+
+- **medRxiv（预印本，v1）**：Alexandra Scalici 等，*Phenotype risk scores (PheRS) for eating disorder aid in the identification of novel eating disorder associated genetic loci*，2026-12-02。摘要报告使用电子病历表型风险评分辅助饮食障碍病例识别，并开展 TWAS 以发现相关基因；结果尚需在前瞻或经人工核验的表型队列中评估。 [文章页](https://www.medrxiv.org/content/10.64898/2026.11.30.26369334v1) · [DOI](https://doi.org/10.64898/2026.11.30.26369334)
+- **arXiv**：通过 arXiv API 检索 q-bio.GN、q-bio.QM、q-bio.CB 并按提交时间筛选，本窗口内未发现可纳入的相关论文；检索到的相邻候选早于窗口起点，故未列入。
+
+## 检索与核验说明
+
+- Nature Portfolio 通过 Crossref 的 10.1038 近期记录发现候选，再逐篇核对 Nature 文章页的标题、作者、刊名、发布日期、摘要和 DOI。
+- bioRxiv 与 medRxiv 分别使用各自的 bioRxiv API 按日期范围和分页检索；arXiv 使用其 API 按指定分类和提交时间检索。预印本按平台标注的发布日筛选。
+- 将候选论文按 DOI 和标题与本地 `sent-papers.json` 比对；本期五篇均未重复。清理阈值为 `sent_date < 2026-11-03`，本次无超过 30 天的记录。
+- 本简报使用 AI 辅助检索、摘要归纳与批判性评述；贡献和局限判断以文章摘要为依据。bioRxiv 与 medRxiv 项目尚未经过同行评审。
+
+---
+
+*Generated by multi-omics-briefing v1.7.0*  
+*检索执行时间：2026-12-03 07:36 HKT（2026-12-02 23:36 UTC）*
